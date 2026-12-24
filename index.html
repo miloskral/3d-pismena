@@ -535,6 +535,30 @@ footer p{ color:var(--muted); font-size:13px; }
   .apps-grid{ grid-template-columns:1fr; }
   .app-frame{ height:240px; }
 }
+
+/* ===== WHAT'S NEW 1.4 ===== */
+.wn{ scroll-margin-top:70px; }
+.wn-top{ display:grid; grid-template-columns:5fr 7fr; gap:56px; align-items:center; margin-bottom:28px; }
+.wn-top img,.wn-card img{ display:block; width:100%; height:auto; }
+.wn-top img{ border-radius:22px; border:1px solid rgba(82,226,255,.28); box-shadow:0 30px 80px rgba(0,0,0,.5); }
+.wn-tag{ display:inline-block; padding:7px 14px; border-radius:999px; background:#ffe9c9; color:#13282c; font-weight:800; font-size:13px; margin-bottom:18px; }
+.wn-top h2{ font-size:44px; line-height:1.08; font-weight:900; letter-spacing:-1.4px; margin-bottom:16px; text-wrap:balance; }
+.wn-top p{ color:var(--muted); font-size:16px; line-height:1.7; margin-bottom:26px; }
+.wn-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.wn-card{ border-radius:20px; overflow:hidden; border:1px solid var(--border); background:var(--panel); }
+.wn-card>div{ padding:20px 24px 24px; }
+.wn-card h3{ font-size:19px; font-weight:800; margin-bottom:8px; }
+.wn-card p{ color:var(--muted); font-size:14.5px; line-height:1.65; }
+.wn-more{ list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:12px 28px; margin-top:28px; padding:24px 28px; border-radius:20px; border:1px solid var(--border); background:var(--panel); }
+.wn-more li{ position:relative; padding-left:20px; font-size:14.5px; line-height:1.5; }
+.wn-more li::before{ content:''; position:absolute; left:0; top:.5em; width:8px; height:8px; border-radius:50%; background:#ffd9a0; }
+/* popisy pod screenshotmi (nové menu by prekryli) */
+.screenshot-overlay{ position:static; background:none; padding:18px 22px 22px; }
+.screenshot-label{ font-size:16px; margin-bottom:6px; }
+.screenshot-desc{ font-size:14px; line-height:1.6; }
+@media(max-width:700px){ .logo span{ display:none; } .nav-links{ gap:12px; } .nav-inner{ padding:12px 16px; } .nav-links .btn{ padding:10px 14px; } }
+@media(max-width:1100px){ .wn-top{ grid-template-columns:1fr; gap:28px; } }
+@media(max-width:700px){ .wn-grid,.wn-more{ grid-template-columns:1fr; } .wn-top h2{ font-size:32px; } }
 </style>
 </head>
 <body>
@@ -573,7 +597,7 @@ footer p{ color:var(--muted); font-size:13px; }
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-content">
-      <div class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">🌐 NEW · Web App — run it in your browser</span></div>
+      <a href="#whats-new" class="badge" style="text-decoration:none"><span class="badge-dot"></span><span data-wn="badge">NEW · Version 1.4, completely redesigned</span></a>
       <h1 data-i18n="hero.h1">Generate <span class="glow">3D illuminated</span> channel letters for signage</h1>
       <p data-i18n="hero.p">Professional desktop software for producing illuminated advertising letters using 3D printing. Import a <strong style="color:var(--text)">DXF</strong> file and export a print-ready STL in seconds.</p>
       <div class="hero-buttons">
@@ -595,28 +619,28 @@ footer p{ color:var(--muted); font-size:13px; }
   </div>
 </section>
 
-<!-- WHATS NEW BANNER -->
-<section style="padding:60px 28px 0;">
+<!-- WHATS NEW: texty su vo whatsnew.js -->
+<section id="whats-new" class="wn">
   <div class="container">
-    <div class="reveal" style="background:linear-gradient(135deg,rgba(82,226,255,0.12),rgba(0,200,255,0.05));border:1px solid rgba(82,226,255,0.35);border-radius:28px;padding:36px 40px;box-shadow:0 0 60px rgba(82,226,255,0.12);position:relative;overflow:hidden;">
-      <div style="display:flex;align-items:flex-start;gap:24px;flex-wrap:wrap;">
-        <div style="flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:8px 16px;border-radius:999px;background:var(--cyan);color:#001820;font-weight:900;font-size:13px;letter-spacing:.05em;box-shadow:0 0 24px rgba(82,226,255,0.5);">
-          <span style="width:8px;height:8px;border-radius:50%;background:#001820;animation:pulse 2s infinite;"></span>
-          <span data-i18n="new.since">NEW · Web application</span>
+    <div class="wn-top reveal">
+      <div>
+        <span class="wn-tag" data-wn="tag">NEW · Version 1.4</span>
+        <h2 data-wn="title">A completely redesigned 3D Channel Letters</h2>
+        <p data-wn="sub"></p>
+        <div class="hero-buttons">
+          <a href="https://app.lumisign3d.com/app" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-wn="open">Open Web App</a>
+          <a href="#download" class="btn btn-secondary btn-lg" data-wn="dl">Download for Mac / Windows</a>
         </div>
-        <div style="flex:1 1 320px;">
-          <h3 style="font-size:24px;font-weight:900;letter-spacing:-0.5px;margin-bottom:8px;" data-i18n="new.title">3D Channel Letters now runs in your browser</h3>
-          <p style="color:var(--muted);font-size:15px;line-height:1.65;" data-i18n="new.desc">The complete app is now also available online at <strong style="color:var(--text)">app.lumisign3d.com</strong> — the same DXF import, real-time 3D preview and STL export, straight in your browser with nothing to install. The desktop apps for macOS and Windows remain fully available.</p>
-        </div>
-        <a href="https://app.lumisign3d.com/app" target="_blank" rel="noopener" class="btn btn-primary btn-lg" style="flex:0 0 auto;align-self:center;" data-i18n="hero.btn3">🌐 Open Web App</a>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:24px;" data-i18n="new.chips">
-        <div style="padding:10px 14px;border-radius:12px;background:rgba(82,226,255,0.06);border:1px solid rgba(82,226,255,0.18);font-size:13px;font-weight:600;color:var(--text);">🌐 Runs in any modern browser</div>
-        <div style="padding:10px 14px;border-radius:12px;background:rgba(82,226,255,0.06);border:1px solid rgba(82,226,255,0.18);font-size:13px;font-weight:600;color:var(--text);">⚡ Nothing to install</div>
-        <div style="padding:10px 14px;border-radius:12px;background:rgba(82,226,255,0.06);border:1px solid rgba(82,226,255,0.18);font-size:13px;font-weight:600;color:var(--text);">🆓 Free — no license key</div>
-        <div style="padding:10px 14px;border-radius:12px;background:rgba(82,226,255,0.06);border:1px solid rgba(82,226,255,0.18);font-size:13px;font-weight:600;color:var(--text);">💻 macOS &amp; Windows still available</div>
-      </div>
+      <img src="new-main.jpg" alt="3D Channel Letters 1.4" width="1440" height="810">
     </div>
+    <div class="wn-grid">
+      <article class="wn-card reveal"><img src="new-halo.jpg" alt="Halo lighting" loading="lazy" width="1440" height="810"><div><h3 data-wn="c.0.0">Halo lighting</h3><p data-wn="c.0.1"></p></div></article>
+      <article class="wn-card reveal"><img src="new-double.jpg" alt="Double-sided light boxes" loading="lazy" width="1440" height="810"><div><h3 data-wn="c.1.0">Double-sided light boxes</h3><p data-wn="c.1.1"></p></div></article>
+      <article class="wn-card reveal"><img src="new-dual.jpg" alt="Two-material wall" loading="lazy" width="1440" height="810"><div><h3 data-wn="c.2.0">Two-material wall</h3><p data-wn="c.2.1"></p></div></article>
+      <article class="wn-card reveal"><img src="new-template.jpg" alt="Drilling template" loading="lazy" width="1440" height="810"><div><h3 data-wn="c.3.0">Drilling template</h3><p data-wn="c.3.1"></p></div></article>
+    </div>
+    <ul class="wn-more reveal"><li data-wn="m.0"></li><li data-wn="m.1"></li><li data-wn="m.2"></li><li data-wn="m.3"></li><li data-wn="m.4"></li><li data-wn="m.5"></li></ul>
   </div>
 </section>
 
@@ -743,49 +767,49 @@ footer p{ color:var(--muted); font-size:13px; }
     </div>
     <div class="screenshots-grid">
       <div class="screenshot-card reveal">
-        <img src="screen1.png" alt="SOURCE panel — DXF import">
+        <img src="screen1.jpg?v=140" alt="SOURCE panel — DXF import">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s1.l">SOURCE — DXF Import</div>
           <div class="screenshot-desc" data-i18n="s1.d">Load any DXF vector file with one click. The header instantly shows file size and the number of curves detected. Choose unit scale (mm or inches) and tune curve tolerance for the level of precision your geometry needs.</div>
         </div>
       </div>
       <div class="screenshot-card reveal">
-        <img src="screen2.png" alt="WALLS panel — thickness and depth settings">
+        <img src="screen2.jpg?v=140" alt="WALLS panel — thickness and depth settings">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s2.l">WALLS — Thickness, Depth &amp; Wall Inward</div>
           <div class="screenshot-desc" data-i18n="s2.d">Set outer wall thickness and box depth. The built-in cross-section diagram shows exactly how the wall, acrylic and tolerances relate. Switch on <strong style="color:var(--text)">Wall inward (flush with acrylic)</strong> when the DXF already represents the finished letter outline.</div>
         </div>
       </div>
       <div class="screenshot-card reveal">
-        <img src="screen3.png" alt="ACRYLIC panel — rebate parameters">
+        <img src="screen3.jpg?v=140" alt="ACRYLIC panel — rebate parameters">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s3.l">ACRYLIC — Rebate &amp; Solid Front</div>
           <div class="screenshot-desc" data-i18n="s3.d">Acrylic thickness (3 mm), rebate width (2 mm), clearance around the acrylic (0.2 mm) and inset below the top edge. Or enable <strong style="color:var(--text)">Solid front (no acrylic)</strong> for fully printed letters meant to be painted or lacquered.</div>
         </div>
       </div>
       <div class="screenshot-card reveal">
-        <img src="screen4.png" alt="BACK panel — cover type selection">
+        <img src="screen4.jpg?v=140" alt="BACK panel — cover type selection">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s4.l">BACK — 6 types &amp; Explode View</div>
           <div class="screenshot-desc" data-i18n="s4.d">Six back types in a single picker: W – Open, I – Solid, S – Snap-in, G – Groove, V – Insert, F – Falc. Tune back thickness, snap-lip height &amp; thickness, and back-to-wall clearance. Use the <strong style="color:var(--text)">Explode</strong> slider to separate parts and inspect the fit before printing.</div>
         </div>
       </div>
       <div class="screenshot-card reveal">
-        <img src="screen5.png" alt="COLORS panel — wall and acrylic color selection">
+        <img src="screen5.jpg?v=140" alt="COLORS panel — wall and acrylic color selection">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s5.l">COLORS — Wall · Acrylic · Base</div>
           <div class="screenshot-desc" data-i18n="s5.d">Three independent color groups — wall body, translucent acrylic and the back/base. Eight presets in each group plus a full custom-color picker. Show / hide Walls, Acrylic and Base individually in the preview using the <strong style="color:var(--text)">Show</strong> toggles.</div>
         </div>
       </div>
       <div class="screenshot-card reveal">
-        <img src="screen6.png" alt="Language selection — 11 languages including English, Slovak, German, Czech, Polish, Spanish, Chinese, Russian, French, Italian and Hungarian">
+        <img src="screen6.jpg?v=140" alt="Language selection — 11 languages including English, Slovak, German, Czech, Polish, Spanish, Chinese, Russian, French, Italian and Hungarian">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s6.l">VIEWPORT — Explode View</div>
           <div class="screenshot-desc" data-i18n="s6.d">The <strong style="color:var(--text)">Explode</strong> slider separates the wall, acrylic and back so you can visually verify how the parts fit. An interactive <strong style="color:var(--text)">orientation cube</strong> in the corner snaps to any standard view with a single click — and double-click fits the model to the viewport.</div>
         </div>
       </div>
       <div class="screenshot-card reveal" style="grid-column:1/-1;">
-        <img src="screen7.png" alt="Custom color picker with full spectrum grid" style="max-height:420px;object-fit:cover;object-position:top;">
+        <img src="screen7.jpg?v=140" alt="Custom color picker with full spectrum grid" style="max-height:420px;object-fit:cover;object-position:top;">
         <div class="screenshot-overlay">
           <div class="screenshot-label" data-i18n="s7.l">LANGUAGES — 11 LANGUAGES</div>
           <div class="screenshot-desc" data-i18n="s7.d">The app is available in <strong style="color:var(--text)">English</strong>, <strong style="color:var(--text)">Slovenčina</strong>, <strong style="color:var(--text)">Deutsch</strong>, <strong style="color:var(--text)">Čeština</strong>, <strong style="color:var(--text)">Polski</strong>, <strong style="color:var(--text)">Español</strong>, <strong style="color:var(--text)">中文</strong>, <strong style="color:var(--text)">Русский</strong>, <strong style="color:var(--text)">Français</strong>, <strong style="color:var(--text)">Italiano</strong> and <strong style="color:var(--text)">Magyar</strong>. Switch languages at any time from the flag dropdown in the top-left corner — every label, tooltip and message follows.</div>
@@ -827,7 +851,7 @@ footer p{ color:var(--muted); font-size:13px; }
         </div>
       </div>
       <div class="workflow-visual">
-        <img src="screen7.png" alt="Color customization preview">
+        <img src="screen7.jpg?v=140" alt="Color customization preview">
       </div>
     </div>
   </div>
@@ -849,7 +873,7 @@ footer p{ color:var(--muted); font-size:13px; }
       <!-- 1 · Web App -->
       <div class="app-card reveal">
         <div class="app-frame">
-          <img src="screen6.png" alt="3D Channel Letters Web — 3D preview with explode view" loading="lazy">
+          <img src="screen6.jpg?v=140" alt="3D Channel Letters Web — 3D preview with explode view" loading="lazy">
           <a class="app-frame-link" href="https://app.lumisign3d.com/app" target="_blank" rel="noopener" aria-label="3D Channel Letters — Web"></a>
         </div>
         <div class="app-body">
@@ -1068,7 +1092,7 @@ footer p{ color:var(--muted); font-size:13px; }
     </div>
 
     <!-- DONATE BUTTONS -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:640px;margin:0 auto 40px;" class="reveal">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;max-width:640px;margin:0 auto 40px;" class="reveal">
       <a href="https://paypal.me/miloskral1" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px 20px;background:linear-gradient(160deg,rgba(0,48,135,0.18),rgba(0,156,222,0.08));border:1px solid rgba(0,156,222,0.35);border-radius:16px;text-decoration:none;color:#fff;transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;">
         <div style="font-size:13px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;" data-i18n="pay.opt1">Option 1</div>
         <div style="font-size:24px;font-weight:700;color:#fff;" data-i18n="pay.paypal">Donate with PayPal</div>
@@ -1446,5 +1470,6 @@ document.querySelectorAll('.screenshot-card').forEach((c, i) => c.style.transiti
   apply(getLang());
 })();
 </script>
+<script src="whatsnew.js?v=140"></script>
 </body>
 </html>
