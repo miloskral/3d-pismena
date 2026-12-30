@@ -531,6 +531,10 @@ footer p{ color:var(--muted); font-size:13px; }
 }
 .app-open{ margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--cyan); text-decoration:none; }
 .app-open:hover{ text-decoration:underline; }
+@media(min-width:1101px){
+  .app-card-wide{ grid-column:1 / -1; flex-direction:row; }
+  .app-card-wide .app-frame{ flex:0 0 50%; height:340px; border-bottom:0; border-right:1px solid var(--border); }
+}
 @media(max-width:1100px){
   .apps-grid{ grid-template-columns:1fr; }
   .app-frame{ height:240px; }
@@ -991,6 +995,22 @@ footer p{ color:var(--muted); font-size:13px; }
         </div>
       </div>
 
+      <!-- 7 · Bellows Designer -->
+      <div class="app-card app-card-wide reveal">
+        <div class="app-frame">
+          <iframe src="https://bellows.lumisign3d.com/" loading="lazy" tabindex="-1" scrolling="no" title="Bellows Designer"></iframe>
+          <span class="app-live"><span class="app-live-dot"></span><span data-i18n="apps.live">LIVE</span></span>
+          <a class="app-frame-link" href="https://bellows.lumisign3d.com/" target="_blank" rel="noopener" aria-label="Bellows Designer"></a>
+        </div>
+        <div class="app-body">
+          <div class="app-kind" data-i18n="apps.a7k">Web tool</div>
+          <h3 data-i18n="apps.a7t">Bellows Designer</h3>
+          <p data-i18n="apps.a7d">Design replacement bellows for vintage and large-format cameras. Enter the front and rear frame sizes and the length, check the result in 3D and download a 1:1 pattern with stiffeners — as SVG or DXF for laser cutting, or as a PDF to print on A4.</p>
+          <div class="app-chips" data-i18n="apps.a7chips"><span class="app-chip">Camera bellows</span><span class="app-chip">3D preview</span><span class="app-chip">SVG · DXF for laser</span><span class="app-chip">1:1 PDF on A4</span></div>
+          <a href="https://bellows.lumisign3d.com/" target="_blank" rel="noopener" class="app-open"><span data-i18n="apps.open">Open</span> bellows.lumisign3d.com ↗</a>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -1393,7 +1413,7 @@ document.querySelectorAll('.screenshot-card').forEach((c, i) => c.style.transiti
 </script>
 
 <!-- ===== i18n / language switcher ===== -->
-<script src="translations.js?v=20260722"></script>
+<script src="translations.js?v=20261230"></script>
 <script>
 (function(){
   const DEFAULT = 'en';
