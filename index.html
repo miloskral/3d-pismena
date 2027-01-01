@@ -633,7 +633,7 @@ footer p{ color:var(--muted); font-size:13px; }
         <p data-wn="sub"></p>
         <div class="hero-buttons">
           <a href="https://app.lumisign3d.com/app" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-wn="open">Open Web App</a>
-          <a href="#download" class="btn btn-secondary btn-lg" data-wn="dl">Download for Mac / Windows</a>
+          <a href="#download" class="btn btn-secondary btn-lg" data-wn="dl">Download for Mac / Windows / iPad</a>
         </div>
       </div>
       <img src="new-main.jpg" alt="3D Channel Letters 1.4" width="1440" height="810">
@@ -1032,7 +1032,7 @@ footer p{ color:var(--muted); font-size:13px; }
         <div class="pricing-feature" data-i18n="price.f2">Real-time 3D preview</div>
         <div class="pricing-feature" data-i18n="price.f3">All six base types · STL per object</div>
         <div class="pricing-feature" data-i18n="price.f4">Full custom color system (wall · acrylic · base)</div>
-        <div class="pricing-feature" data-i18n="price.f5">macOS · Windows · Web browser</div>
+        <div class="pricing-feature" data-i18n="price.f5">macOS · Windows · iPad · Web browser</div>
         <div class="pricing-feature" data-i18n="price.f6">No license key — no account required</div>
         <div class="pricing-feature" data-i18n="price.f7">All LumiSign3D web apps included (NEON · DXF Generator · Gift Box · Perimeters · LED Simulator)</div>
       </div>
@@ -1048,7 +1048,7 @@ footer p{ color:var(--muted); font-size:13px; }
     <div class="section-title reveal">
       <div class="section-label" data-i18n="dl.label">Download</div>
       <h2 data-i18n="dl.title">Download the Application</h2>
-      <p data-i18n="dl.sub">Use it right in your browser, or download for macOS and Windows. Completely free — no license key, no account required.</p>
+      <p data-i18n="dl.sub">Use it right in your browser, or download for macOS, Windows and iPad. Completely free — no license key, no account required.</p>
     </div>
 
     <!-- WEB APP -->
@@ -1079,6 +1079,14 @@ footer p{ color:var(--muted); font-size:13px; }
           <strong data-i18n="dl.winT">Download for Windows</strong>
           <span data-i18n="dl.winS">x64 setup · Windows 10 / 11 · See install notes below</span>
         </div>
+      </a>
+      <a href="https://apps.apple.com/app/id6852056576" target="_blank" rel="noopener" class="download-btn" id="dlIpad" style="grid-column:1/-1;">
+        <div class="download-icon"><img src="apple.png" alt="Apple" style="width:26px;height:26px;object-fit:contain;"></div>
+        <div class="download-text">
+          <strong data-i18n="dl.ipadT">Download for iPad</strong>
+          <span data-i18n="dl.ipadS">Free on the App Store · iPadOS 16.4 or later</span>
+        </div>
+        <div style="margin-left:auto;padding:8px 16px;border-radius:999px;border:1px solid rgba(82,226,255,.35);color:var(--cyan);font-weight:800;font-size:13px;white-space:nowrap;">App Store →</div>
       </a>
     </div>
 
@@ -1162,7 +1170,7 @@ footer p{ color:var(--muted); font-size:13px; }
       <!-- 01 TERMS OF SERVICE -->
       <article id="legal-terms" class="legal-card reveal">
         <h3><span class="legal-num">01</span><span data-i18n="lt.h">Terms of Service</span></h3>
-        <p class="legal-sub" data-i18n="lt.intro">These terms govern your use of 3D Channel Letters (the “Software”), a desktop application for macOS and Windows that generates 3D-printable STL files from DXF vector input for the production of illuminated channel letters. By downloading, installing, or using the Software, you agree to these terms.</p>
+        <p class="legal-sub" data-i18n="lt.intro">These terms govern your use of 3D Channel Letters (the “Software”), an application for macOS, Windows and iPad that generates 3D-printable STL files from DXF vector input for the production of illuminated channel letters. By downloading, installing, or using the Software, you agree to these terms.</p>
 
         <h4 data-i18n="lt.h1">Provider</h4>
         <p data-i18n="lt.p1">The Software is developed and provided by <strong>Miloš Kráľ</strong>, an individual sole developer based in the Slovak Republic, European Union.</p>
@@ -1243,7 +1251,7 @@ footer p{ color:var(--muted); font-size:13px; }
         <p data-i18n="ll.p6">Updates are free. The developer may change, extend or discontinue the Software or any web app at any time; any change to the free model will be announced on this page in advance.</p>
 
         <h4 data-i18n="ll.h7">App signing &amp; integrity</h4>
-        <p data-i18n="ll.p7">The macOS build is <strong>Apple-signed and notarized</strong>. Always download the Software from <a href="https://www.lumisign3d.com">www.lumisign3d.com</a> — versions distributed elsewhere are unauthorized and may be tampered with.</p>
+        <p data-i18n="ll.p7">The macOS build is <strong>Apple-signed and notarized</strong>. Always download the Software from <a href="https://www.lumisign3d.com">www.lumisign3d.com</a> or, for iPad, from the <a href="https://apps.apple.com/app/id6852056576">App Store</a> — versions distributed elsewhere are unauthorized and may be tampered with.</p>
 
         <h4 data-i18n="ll.h8">LumiSign3D web apps</h4>
         <p data-i18n="ll.p8">The same terms apply to <a href="https://neon.lumisign3d.com">LumiSign NEON</a> and all other LumiSign3D web apps — all free of charge.</p>
@@ -1413,7 +1421,7 @@ document.querySelectorAll('.screenshot-card').forEach((c, i) => c.style.transiti
 </script>
 
 <!-- ===== i18n / language switcher ===== -->
-<script src="translations.js?v=20261230"></script>
+<script src="translations.js?v=20270101"></script>
 <script>
 (function(){
   const DEFAULT = 'en';
@@ -1490,6 +1498,6 @@ document.querySelectorAll('.screenshot-card').forEach((c, i) => c.style.transiti
   apply(getLang());
 })();
 </script>
-<script src="whatsnew.js?v=140"></script>
+<script src="whatsnew.js?v=141"></script>
 </body>
 </html>
