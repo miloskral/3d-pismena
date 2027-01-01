@@ -99,7 +99,7 @@ en: {
   "price.f2": "Real-time 3D preview",
   "price.f3": "All six base types · STL per object",
   "price.f4": "Full custom color system (wall · acrylic · base)",
-  "price.f5": "macOS · Windows · iPad ·Web browser",
+  "price.f5": "macOS · Windows · iPad · Web browser",
   "price.f6": `No license key — no account required`,
   "price.f7": "All LumiSign3D web apps included (NEON · DXF Generator · Gift Box · Perimeters · LED Simulator)",
 
@@ -374,7 +374,7 @@ sk: {
   "price.f2": "3D náhľad v reálnom čase",
   "price.f3": "Všetkých šesť typov základne · STL na objekt",
   "price.f4": "Plný vlastný farebný systém (stena · akryl · základňa)",
-  "price.f5": "macOS · Windows · iPad ·webový prehliadač",
+  "price.f5": "macOS · Windows · iPad · webový prehliadač",
   "price.f6": `Bez licenčného kľúča — bez účtu`,
   "price.f7": "Všetky webové aplikácie LumiSign3D v cene (NEON · DXF Generátor · Gift Box · Perimeters · LED Simulator)",
 
@@ -427,7 +427,7 @@ sk: {
 
   "dl.label": "Stiahnuť",
   "dl.title": "Stiahnuť aplikáciu",
-  "dl.sub": `Používajte ju priamo v prehliadači alebo si ju stiahnite pre macOS, Windows a iPad.Úplne zadarmo — bez licenčného kľúča, bez účtu.`,
+  "dl.sub": `Používajte ju priamo v prehliadači alebo si ju stiahnite pre macOS, Windows a iPad. Úplne zadarmo — bez licenčného kľúča, bez účtu.`,
   "dl.webT": "Otvoriť webovú aplikáciu",
   "dl.webS": "Online aplikácia — beží v každom modernom prehliadači, netreba nič inštalovať",
   "dl.macT": "Stiahnuť pre macOS",
@@ -649,7 +649,7 @@ cs: {
   "price.f2": "3D náhled v reálném čase",
   "price.f3": "Všech šest typů základny · STL na objekt",
   "price.f4": "Plný vlastní barevný systém (stěna · akryl · základna)",
-  "price.f5": "macOS · Windows · iPad ·webový prohlížeč",
+  "price.f5": "macOS · Windows · iPad · webový prohlížeč",
   "price.f6": `Bez licenčního klíče — bez účtu`,
   "price.f7": "Všechny webové aplikace LumiSign3D v ceně (NEON · DXF Generátor · Gift Box · Perimeters · LED Simulator)",
 
@@ -702,7 +702,7 @@ cs: {
 
   "dl.label": "Stáhnout",
   "dl.title": "Stáhnout aplikaci",
-  "dl.sub": `Používejte ji přímo v prohlížeči, nebo si ji stáhněte pro macOS, Windows a iPad.Zcela zdarma — bez licenčního klíče, bez účtu.`,
+  "dl.sub": `Používejte ji přímo v prohlížeči, nebo si ji stáhněte pro macOS, Windows a iPad. Zcela zdarma — bez licenčního klíče, bez účtu.`,
   "dl.webT": "Otevřít webovou aplikaci",
   "dl.webS": "Online aplikace — běží v každém moderním prohlížeči, není třeba nic instalovat",
   "dl.macT": "Stáhnout pro macOS",
@@ -924,7 +924,7 @@ de: {
   "price.f2": "Echtzeit-3D-Vorschau",
   "price.f3": "Alle sechs Basistypen · STL pro Objekt",
   "price.f4": "Vollständiges eigenes Farbsystem (Wand · Acryl · Basis)",
-  "price.f5": "macOS · Windows · iPad ·Webbrowser",
+  "price.f5": "macOS · Windows · iPad · Webbrowser",
   "price.f6": `Kein Lizenzschlüssel — kein Konto nötig`,
   "price.f7": "Alle LumiSign3D-Web-Apps inklusive (NEON · DXF-Generator · Gift Box · Perimeters · LED Simulator)",
 
@@ -1199,7 +1199,7 @@ pl: {
   "price.f2": "Podgląd 3D w czasie rzeczywistym",
   "price.f3": "Wszystkie sześć typów podstawy · STL na obiekt",
   "price.f4": "Pełny własny system kolorów (ściana · akryl · podstawa)",
-  "price.f5": "macOS · Windows · iPad ·przeglądarka",
+  "price.f5": "macOS · Windows · iPad · przeglądarka",
   "price.f6": `Bez klucza licencyjnego — bez konta`,
   "price.f7": "Wszystkie aplikacje webowe LumiSign3D w cenie (NEON · Generator DXF · Gift Box · Perimeters · LED Simulator)",
 
@@ -1252,7 +1252,7 @@ pl: {
 
   "dl.label": "Pobierz",
   "dl.title": "Pobierz aplikację",
-  "dl.sub": `Używaj jej w przeglądarce lub pobierz na macOS, Windows i iPada.Całkowicie za darmo — bez klucza licencyjnego, bez konta.`,
+  "dl.sub": `Używaj jej w przeglądarce lub pobierz na macOS, Windows i iPada. Całkowicie za darmo — bez klucza licencyjnego, bez konta.`,
   "dl.webT": "Otwórz aplikację webową",
   "dl.webS": "Aplikacja online — działa w każdej nowoczesnej przeglądarce, bez instalacji",
   "dl.macT": "Pobierz dla macOS",
@@ -1474,7 +1474,7 @@ hu: {
   "price.f2": "Valós idejű 3D előnézet",
   "price.f3": "Mind a hat alaptípus · STL objektumonként",
   "price.f4": "Teljes egyéni színrendszer (fal · akril · alap)",
-  "price.f5": "macOS · Windows · iPad ·böngésző",
+  "price.f5": "macOS · Windows · iPad · böngésző",
   "price.f6": `Nincs licenckulcs — fiók nem szükséges`,
   "price.f7": "Minden LumiSign3D webalkalmazás az árban (NEON · DXF Generátor · Gift Box · Perimeters · LED Simulator)",
 
@@ -1527,7 +1527,7 @@ hu: {
 
   "dl.label": "Letöltés",
   "dl.title": "Alkalmazás letöltése",
-  "dl.sub": `Használja közvetlenül a böngészőben, vagy töltse le macOS-re, Windowsra és iPadre.Teljesen ingyenes — licenckulcs és fiók nélkül.`,
+  "dl.sub": `Használja közvetlenül a böngészőben, vagy töltse le macOS-re, Windowsra és iPadre. Teljesen ingyenes — licenckulcs és fiók nélkül.`,
   "dl.webT": "Webalkalmazás megnyitása",
   "dl.webS": "Online alkalmazás — bármely modern böngészőben fut, telepítés nélkül",
   "dl.macT": "Letöltés macOS-re",
@@ -1749,7 +1749,7 @@ es: {
   "price.f2": "Vista previa 3D en tiempo real",
   "price.f3": "Los seis tipos de base · STL por objeto",
   "price.f4": "Sistema de color personalizado completo (pared · acrílico · base)",
-  "price.f5": "macOS · Windows · iPad ·navegador web",
+  "price.f5": "macOS · Windows · iPad · navegador web",
   "price.f6": `Sin clave de licencia — sin cuenta`,
   "price.f7": "Todas las apps web de LumiSign3D incluidas (NEON · Generador DXF · Gift Box · Perimeters · LED Simulator)",
 
@@ -1802,7 +1802,7 @@ es: {
 
   "dl.label": "Descargar",
   "dl.title": "Descargar la aplicación",
-  "dl.sub": `Úsala directamente en el navegador o descárgala para macOS, Windows y iPad.Totalmente gratis — sin clave de licencia, sin cuenta.`,
+  "dl.sub": `Úsala directamente en el navegador o descárgala para macOS, Windows y iPad. Totalmente gratis — sin clave de licencia, sin cuenta.`,
   "dl.webT": "Abrir la aplicación web",
   "dl.webS": "Aplicación online — funciona en cualquier navegador moderno, sin instalación",
   "dl.macT": "Descargar para macOS",
@@ -2024,7 +2024,7 @@ it: {
   "price.f2": "Anteprima 3D in tempo reale",
   "price.f3": "Tutti i sei tipi di base · STL per oggetto",
   "price.f4": "Sistema di colore personalizzato completo (parete · acrilico · base)",
-  "price.f5": "macOS · Windows · iPad ·browser web",
+  "price.f5": "macOS · Windows · iPad · browser web",
   "price.f6": `Nessuna chiave di licenza — nessun account`,
   "price.f7": "Tutte le app web LumiSign3D incluse (NEON · Generatore DXF · Gift Box · Perimeters · LED Simulator)",
 
@@ -2077,7 +2077,7 @@ it: {
 
   "dl.label": "Scarica",
   "dl.title": "Scarica l'applicazione",
-  "dl.sub": `Usala direttamente nel browser o scaricala per macOS, Windows e iPad.Completamente gratis — nessuna chiave di licenza, nessun account.`,
+  "dl.sub": `Usala direttamente nel browser o scaricala per macOS, Windows e iPad. Completamente gratis — nessuna chiave di licenza, nessun account.`,
   "dl.webT": "Apri l'applicazione web",
   "dl.webS": "Applicazione online — funziona in qualsiasi browser moderno, nessuna installazione",
   "dl.macT": "Scarica per macOS",
@@ -2299,7 +2299,7 @@ fr: {
   "price.f2": "Aperçu 3D en temps réel",
   "price.f3": "Les six types de base · STL par objet",
   "price.f4": "Système de couleur personnalisé complet (paroi · acrylique · base)",
-  "price.f5": "macOS · Windows · iPad ·navigateur web",
+  "price.f5": "macOS · Windows · iPad · navigateur web",
   "price.f6": `Sans clé de licence — sans compte`,
   "price.f7": "Toutes les apps web LumiSign3D incluses (NEON · Générateur DXF · Gift Box · Perimeters · LED Simulator)",
 
@@ -2352,7 +2352,7 @@ fr: {
 
   "dl.label": "Télécharger",
   "dl.title": "Télécharger l'application",
-  "dl.sub": `Utilisez-la directement dans le navigateur ou téléchargez-la pour macOS, Windows et iPad.Entièrement gratuite — sans clé de licence, sans compte.`,
+  "dl.sub": `Utilisez-la directement dans le navigateur ou téléchargez-la pour macOS, Windows et iPad. Entièrement gratuite — sans clé de licence, sans compte.`,
   "dl.webT": "Ouvrir l'application web",
   "dl.webS": "Application en ligne — fonctionne dans tout navigateur moderne, aucune installation",
   "dl.macT": "Télécharger pour macOS",
@@ -2574,7 +2574,7 @@ ru: {
   "price.f2": "3D-предпросмотр в реальном времени",
   "price.f3": "Все шесть типов основания · STL на объект",
   "price.f4": "Полная пользовательская система цвета (стенка · акрил · основание)",
-  "price.f5": "macOS · Windows · iPad ·веб-браузер",
+  "price.f5": "macOS · Windows · iPad · веб-браузер",
   "price.f6": `Без лицензионного ключа — без аккаунта`,
   "price.f7": "Все веб-приложения LumiSign3D включены (NEON · Генератор DXF · Gift Box · Perimeters · LED Simulator)",
 
@@ -2627,7 +2627,7 @@ ru: {
 
   "dl.label": "Скачать",
   "dl.title": "Скачать приложение",
-  "dl.sub": `Используйте прямо в браузере или скачайте для macOS, Windows и iPad.Полностью бесплатно — без лицензионного ключа и аккаунта.`,
+  "dl.sub": `Используйте прямо в браузере или скачайте для macOS, Windows и iPad. Полностью бесплатно — без лицензионного ключа и аккаунта.`,
   "dl.webT": "Открыть веб-приложение",
   "dl.webS": "Онлайн-приложение — работает в любом современном браузере, без установки",
   "dl.macT": "Скачать для macOS",
@@ -2849,7 +2849,7 @@ zh: {
   "price.f2": "实时 3D 预览",
   "price.f3": "全部六种底座类型 · 按对象导出 STL",
   "price.f4": "完整自定义颜色系统（壁面 · 亚克力 · 底座）",
-  "price.f5": "macOS · Windows · iPad ·网页浏览器",
+  "price.f5": "macOS · Windows · iPad · 网页浏览器",
   "price.f6": `无需许可证密钥 — 无需账户`,
   "price.f7": "包含所有 LumiSign3D 网页应用（NEON · DXF 生成器 · Gift Box · Perimeters · LED Simulator）",
 
